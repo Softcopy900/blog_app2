@@ -19,4 +19,6 @@ class AppPallete {
   // I want to do it in the develop branch so i can merge it together
   // with the master branch.
 
+  //1,2,3,4,5,6
+  
 }
